@@ -1,5 +1,4 @@
 # LLMSettings
-
 ## Inference
 - Temperature: `0.6`
 - Context Overflow: `Stop at Limit`
@@ -14,7 +13,8 @@
 - Keep Model in Memory: off `❌`
 - K/V Cache: `Q8_0`
 - optional turn off `--mmproj` to save vram if no vision needed
-- llama.cpp Arguments Override:
+
+## llama.cpp Arguments Override:
 (Copy -> LMStudio -> Import Overrides from Clipboard
 ```json
 {
